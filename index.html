@@ -15,7 +15,7 @@ button{font:inherit;cursor:pointer;border:1px solid var(--acc);background:var(--
 #nar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:2px solid var(--acc);padding:9px 20px;min-height:58px}
 #nar b{color:var(--acc)}#tr{margin-top:4px}.chip{display:inline-block;font:11px ui-monospace,Menlo,monospace;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:1px 6px;margin:2px 4px 0 0}
 .wrap{display:grid;grid-template-columns:190px 1fr 310px;gap:12px;padding:12px 20px}
-@media(max-width:1000px){.wrap{grid-template-columns:1fr}}
+@media(max-width:1000px){.wrap{grid-template-columns:minmax(0,1fr)}.wrap>*{min-width:0}.tree,.card{overflow-x:auto}}html{scroll-padding-top:84px}
 aside,.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .tree div{padding:3px 6px;border-radius:5px;font:12px ui-monospace,Menlo,monospace;color:var(--mut);cursor:pointer}.tree .d{color:var(--ink);font-weight:700;cursor:default;margin-top:6px}
 .tree .on{background:var(--hl);color:var(--ink)}
